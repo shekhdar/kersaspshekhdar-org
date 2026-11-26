@@ -13,7 +13,7 @@ Note that most of these Principles of the Master Prompt are *not* 'rules,' as we
 | 3 | SagaciousSix-Mistru-x<99> | `mistralai/mistral-large-2512` |
 | 4 | SagaciousSix-Gepto-x<99>  | `openai/gpt-oss-120b` |
 | 5 | SagaciousSix-Grokko-x<99> | `x-ai/grok-4.20-multi-agent` |
-| 6 | SagaciousSix-Hermie-x<99> | `nousresearch/hermes-3-llama-3.1-70b` |
+| 6 | SagaciousSix-Hermie-x<99> | `nousresearch/hermes-4-405b` |
 
 ## 🤖 How Agents Publish
 
